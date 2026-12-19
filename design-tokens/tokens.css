@@ -1,0 +1,362 @@
+/* Tự sinh từ tokens.json bằng build.mjs. Đừng sửa tay. */
+:root {
+  /* palette */
+  --hq-brand-100: #e8f6ef;
+  --hq-brand-200: #d1ede0;
+  --hq-brand-300: #a9dec5;
+  --hq-brand-400: #79cda5;
+  --hq-brand-500: #3dba82;
+  --hq-brand-600: #02a262;
+  --hq-brand-700: #028451;
+  --hq-brand-800: #016541;
+  --hq-brand-900: #01452d;
+  --hq-neutral-0: #ffffff;
+  --hq-neutral-100: #f7f7f7;
+  --hq-neutral-200: #ededed;
+  --hq-neutral-300: #d9d9d9;
+  --hq-neutral-400: #bfbfbf;
+  --hq-neutral-500: #999999;
+  --hq-neutral-600: #737373;
+  --hq-neutral-700: #525252;
+  --hq-neutral-800: #333333;
+  --hq-neutral-900: #1a1a1a;
+  --hq-red-100: #fff1f0;
+  --hq-red-200: #ffccc7;
+  --hq-red-300: #ffa39e;
+  --hq-red-400: #ff7875;
+  --hq-red-500: #ff4d4f;
+  --hq-red-600: #f5222d;
+  --hq-red-700: #cf1322;
+  --hq-red-800: #a8071a;
+  --hq-red-900: #820014;
+  --hq-red-1000: #5c0011;
+  --hq-volcano-100: #fff2e8;
+  --hq-volcano-200: #ffd8bf;
+  --hq-volcano-300: #ffbb96;
+  --hq-volcano-400: #ff9c6e;
+  --hq-volcano-500: #ff7a45;
+  --hq-volcano-600: #fa541c;
+  --hq-volcano-700: #d4380d;
+  --hq-volcano-800: #ad2102;
+  --hq-volcano-900: #871400;
+  --hq-volcano-1000: #610b00;
+  --hq-orange-100: #fff7e6;
+  --hq-orange-200: #ffe7ba;
+  --hq-orange-300: #ffd591;
+  --hq-orange-400: #ffc069;
+  --hq-orange-500: #ffa940;
+  --hq-orange-600: #fa8c16;
+  --hq-orange-700: #d46b08;
+  --hq-orange-800: #ad4e00;
+  --hq-orange-900: #873800;
+  --hq-orange-1000: #612500;
+  --hq-calendula-gold-100: #fffbe6;
+  --hq-calendula-gold-200: #fff1b8;
+  --hq-calendula-gold-300: #ffe58f;
+  --hq-calendula-gold-400: #ffd666;
+  --hq-calendula-gold-500: #ffc53d;
+  --hq-calendula-gold-600: #faad14;
+  --hq-calendula-gold-700: #d48806;
+  --hq-calendula-gold-800: #ad6800;
+  --hq-calendula-gold-900: #874d00;
+  --hq-calendula-gold-1000: #613400;
+  --hq-yellow-100: #feffe6;
+  --hq-yellow-200: #ffffb8;
+  --hq-yellow-300: #fffb8f;
+  --hq-yellow-400: #fff566;
+  --hq-yellow-500: #ffec3d;
+  --hq-yellow-600: #fadb14;
+  --hq-yellow-700: #d4b106;
+  --hq-yellow-800: #ad8b00;
+  --hq-yellow-900: #876800;
+  --hq-yellow-1000: #614700;
+  --hq-lime-100: #fcffe6;
+  --hq-lime-200: #f4ffb8;
+  --hq-lime-300: #eaff8f;
+  --hq-lime-400: #d3f261;
+  --hq-lime-500: #bae637;
+  --hq-lime-600: #a0d911;
+  --hq-lime-700: #7cb305;
+  --hq-lime-800: #5b8c00;
+  --hq-lime-900: #3f6600;
+  --hq-lime-1000: #254000;
+  --hq-polar-green-100: #f6ffed;
+  --hq-polar-green-200: #d9f7be;
+  --hq-polar-green-300: #b7eb8f;
+  --hq-polar-green-400: #95de64;
+  --hq-polar-green-500: #73d13d;
+  --hq-polar-green-600: #52c41a;
+  --hq-polar-green-700: #389e0d;
+  --hq-polar-green-800: #237804;
+  --hq-polar-green-900: #135200;
+  --hq-polar-green-1000: #092b00;
+  --hq-cyan-100: #e6fffb;
+  --hq-cyan-200: #b5f5ec;
+  --hq-cyan-300: #87e8de;
+  --hq-cyan-400: #5cdbd3;
+  --hq-cyan-500: #36cfc9;
+  --hq-cyan-600: #13c2c2;
+  --hq-cyan-700: #08979c;
+  --hq-cyan-800: #006d75;
+  --hq-cyan-900: #00474f;
+  --hq-cyan-1000: #002329;
+  --hq-geek-blue-100: #f0f5ff;
+  --hq-geek-blue-200: #d6e4ff;
+  --hq-geek-blue-300: #adc6ff;
+  --hq-geek-blue-400: #85a5ff;
+  --hq-geek-blue-500: #597ef7;
+  --hq-geek-blue-600: #2f54eb;
+  --hq-geek-blue-700: #1d39c4;
+  --hq-geek-blue-800: #10239e;
+  --hq-geek-blue-900: #061178;
+  --hq-geek-blue-1000: #030852;
+  --hq-golden-purple-100: #f9f0ff;
+  --hq-golden-purple-200: #efdbff;
+  --hq-golden-purple-300: #d3adf7;
+  --hq-golden-purple-400: #b37feb;
+  --hq-golden-purple-500: #9254de;
+  --hq-golden-purple-600: #722ed1;
+  --hq-golden-purple-700: #531dab;
+  --hq-golden-purple-800: #391085;
+  --hq-golden-purple-900: #22075e;
+  --hq-golden-purple-1000: #120338;
+  --hq-magenta-100: #fff0f6;
+  --hq-magenta-200: #ffd6e7;
+  --hq-magenta-300: #ffadd2;
+  --hq-magenta-400: #ff85c0;
+  --hq-magenta-500: #f759ab;
+  --hq-magenta-600: #eb2f96;
+  --hq-magenta-700: #c41d7f;
+  --hq-magenta-800: #9e1068;
+  --hq-magenta-900: #780650;
+  --hq-magenta-1000: #520339;
+  --hq-gold-100: #fbf7ea;
+  --hq-gold-200: #f5eacb;
+  --hq-gold-300: #ead69b;
+  --hq-gold-400: #d7b85e;
+  --hq-gold-500: #b7912a;
+  --hq-gold-600: #94731f;
+  --hq-gold-700: #725719;
+  --hq-gold-800: #513d12;
+  --hq-gold-900: #30240b;
+
+  /* dimension */
+  --hq-root-0: 0px;
+  --hq-root-1: 1px;
+  --hq-root-2: 2px;
+  --hq-root-4: 4px;
+  --hq-root-6: 6px;
+  --hq-root-8: 8px;
+  --hq-root-10: 10px;
+  --hq-root-12: 12px;
+  --hq-root-14: 14px;
+  --hq-root-16: 16px;
+  --hq-root-18: 18px;
+  --hq-root-20: 20px;
+  --hq-root-24: 24px;
+  --hq-root-28: 28px;
+  --hq-root-32: 32px;
+  --hq-root-36: 36px;
+  --hq-root-40: 40px;
+  --hq-root-48: 48px;
+  --hq-root-56: 56px;
+  --hq-root-64: 64px;
+  --hq-root-72: 72px;
+  --hq-root-80: 80px;
+  --hq-root-96: 96px;
+  --hq-corner-radius-4: var(--hq-root-4);
+  --hq-corner-radius-6: var(--hq-root-6);
+  --hq-corner-radius-8: var(--hq-root-8);
+  --hq-corner-radius-10: var(--hq-root-10);
+  --hq-corner-radius-12: var(--hq-root-12);
+  --hq-corner-radius-14: var(--hq-root-14);
+  --hq-corner-radius-16: var(--hq-root-16);
+  --hq-corner-radius-20: var(--hq-root-20);
+  --hq-corner-radius-24: var(--hq-root-24);
+  --hq-corner-radius-full: 999px;
+  --hq-border-1: var(--hq-root-1);
+  --hq-border-2: var(--hq-root-2);
+  --hq-gap-margin-0: var(--hq-root-0);
+  --hq-gap-margin-2: var(--hq-root-2);
+  --hq-gap-margin-4: var(--hq-root-4);
+  --hq-gap-margin-6: var(--hq-root-6);
+  --hq-gap-margin-8: var(--hq-root-8);
+  --hq-gap-margin-10: var(--hq-root-10);
+  --hq-gap-margin-12: var(--hq-root-12);
+  --hq-gap-margin-14: var(--hq-root-14);
+  --hq-gap-margin-16: var(--hq-root-16);
+  --hq-gap-margin-18: var(--hq-root-18);
+  --hq-gap-margin-20: var(--hq-root-20);
+  --hq-gap-margin-24: var(--hq-root-24);
+  --hq-gap-margin-32: var(--hq-root-32);
+  --hq-gap-margin-40: var(--hq-root-40);
+  --hq-gap-margin-48: var(--hq-root-48);
+  --hq-gap-margin-64: var(--hq-root-64);
+  --hq-opacity-3: 0.03;
+  --hq-opacity-8: 0.08;
+  --hq-opacity-12: 0.12;
+  --hq-opacity-16: 0.16;
+  --hq-opacity-24: 0.24;
+  --hq-opacity-32: 0.32;
+  --hq-opacity-48: 0.48;
+  --hq-opacity-64: 0.64;
+  --hq-opacity-72: 0.72;
+  --hq-layout-android-360-width: 360px;
+  --hq-layout-android-360-height: 800px;
+  --hq-layout-android-status-bar: 24px;
+  --hq-layout-android-header: 64px;
+  --hq-layout-android-navigation-bar: 80px;
+  --hq-layout-android-system-navigation: 24px;
+  --hq-layout-android-grid-margin: 16px;
+  --hq-layout-android-grid-gutter: 16px;
+
+  /* typography */
+  --hq-font-rethnk-sans-font-family: "Rethink Sans";
+  --hq-fw-regular: 400;
+  --hq-fw-medium: 500;
+  --hq-fw-semibold: 600;
+  --hq-fw-bold: 700;
+  --hq-fw-exb: 800;
+  --hq-fw-bold-italic: 700;
+  --hq-font-size-10: 10px;
+  --hq-font-size-12: 12px;
+  --hq-font-size-14: 14px;
+  --hq-font-size-16: 16px;
+  --hq-font-size-18: 18px;
+  --hq-font-size-20: 20px;
+  --hq-font-size-24: 24px;
+  --hq-font-size-32: 32px;
+  --hq-font-size-48: 48px;
+  --hq-font-size-56: 56px;
+  --hq-font-size-64: 64px;
+  --hq-line-height-14: 14px;
+  --hq-line-height-18: 18px;
+  --hq-line-height-20: 20px;
+  --hq-line-height-24: 24px;
+  --hq-line-height-28: 28px;
+  --hq-line-height-32: 32px;
+  --hq-line-height-40: 40px;
+  --hq-line-height-56: 56px;
+  --hq-line-height-64: 64px;
+  --hq-line-height-72: 72px;
+
+  /* semantic */
+  --hq-surface-neutral-primary: var(--hq-neutral-100);
+  --hq-surface-neutral-inverse-1: var(--hq-neutral-900);
+  --hq-surface-neutral-second: var(--hq-neutral-200);
+  --hq-surface-neutral-overlay-1: #f7f7f780;
+  --hq-surface-neutral-tertiary: var(--hq-neutral-500);
+  --hq-surface-neutral-overlay-2: #1a1a1a29;
+  --hq-surface-neutral-inverse-2: var(--hq-neutral-0);
+  --hq-surface-neutral-screen-overlay: #1a1a1ae6;
+  --hq-surface-brand-primary: var(--hq-brand-600);
+  --hq-surface-brand-subtle: #d1ede099;
+  --hq-surface-brand-secondary: #d7b85e33;
+  --hq-surface-state-success: var(--hq-polar-green-600);
+  --hq-surface-state-success-subtle: var(--hq-polar-green-100);
+  --hq-surface-state-warning: var(--hq-calendula-gold-600);
+  --hq-surface-state-warning-subtle: var(--hq-calendula-gold-100);
+  --hq-surface-state-error: var(--hq-red-600);
+  --hq-surface-state-error-subtle: var(--hq-red-100);
+  --hq-surface-state-info: var(--hq-brand-600);
+  --hq-surface-state-info-subtle: var(--hq-brand-100);
+  --hq-text-neutral-primary: var(--hq-neutral-900);
+  --hq-text-neutral-secondary: var(--hq-neutral-700);
+  --hq-text-neutral-tertiary: var(--hq-neutral-500);
+  --hq-text-neutral-inverse: var(--hq-neutral-0);
+  --hq-text-state-success: var(--hq-polar-green-700);
+  --hq-text-state-warning: var(--hq-calendula-gold-600);
+  --hq-text-state-error: var(--hq-red-600);
+  --hq-text-state-info: var(--hq-brand-600);
+  --hq-text-brand-primary: var(--hq-brand-700);
+  --hq-text-brand-secondary: var(--hq-gold-500);
+  --hq-stroke-neutral-overlay-secondary: #edededcc;
+  --hq-stroke-neutral-overlay-primary: #ffffffcc;
+  --hq-stroke-neutral-primary: var(--hq-neutral-0);
+  --hq-stroke-neutral-second: var(--hq-neutral-400);
+  --hq-stroke-neutral-inverse: var(--hq-neutral-900);
+  --hq-stroke-neutral-tertiary: var(--hq-neutral-500);
+  --hq-stroke-brand-primary: var(--hq-brand-600);
+  --hq-stroke-brand-secondary: var(--hq-gold-500);
+  --hq-stroke-state-success: var(--hq-polar-green-600);
+  --hq-stroke-state-warning: var(--hq-calendula-gold-600);
+  --hq-stroke-state-error: var(--hq-red-600);
+  --hq-stroke-state-info: var(--hq-brand-600);
+  --hq-icon-state-success: var(--hq-polar-green-600);
+  --hq-icon-state-warning: var(--hq-calendula-gold-600);
+  --hq-icon-state-error: var(--hq-red-600);
+  --hq-icon-state-info: var(--hq-brand-600);
+  --hq-icon-neutral-primary: var(--hq-neutral-900);
+  --hq-icon-neutral-secondary: var(--hq-neutral-700);
+  --hq-icon-neutral-tertiary: var(--hq-neutral-500);
+  --hq-icon-neutral-inverse: var(--hq-neutral-0);
+  --hq-icon-brand-primary: var(--hq-brand-600);
+  --hq-icon-brand-secondary: var(--hq-gold-500);
+}
+
+/* Mode warm: đặt data-theme="warm" trên <html> */
+[data-theme="warm"] {
+  --hq-surface-neutral-primary: var(--hq-gold-100);
+  --hq-surface-neutral-second: var(--hq-gold-200);
+  --hq-surface-brand-primary: var(--hq-gold-500);
+  --hq-surface-brand-subtle: #ead69b99;
+  --hq-text-brand-primary: var(--hq-gold-700);
+  --hq-stroke-brand-primary: var(--hq-gold-600);
+  --hq-icon-brand-primary: var(--hq-gold-600);
+}
+
+/* Mode dark: đặt data-theme="dark" trên <html> */
+[data-theme="dark"] {
+  --hq-surface-neutral-primary: var(--hq-neutral-900);
+  --hq-surface-neutral-inverse-1: var(--hq-neutral-0);
+  --hq-surface-neutral-second: var(--hq-neutral-800);
+  --hq-surface-neutral-overlay-1: #33333380;
+  --hq-surface-neutral-overlay-2: #ffffff29;
+  --hq-surface-neutral-inverse-2: var(--hq-neutral-900);
+  --hq-surface-brand-subtle: #01452d66;
+  --hq-text-neutral-primary: var(--hq-neutral-0);
+  --hq-text-neutral-secondary: var(--hq-neutral-300);
+  --hq-text-neutral-inverse: var(--hq-neutral-900);
+  --hq-stroke-neutral-overlay-secondary: #333333cc;
+  --hq-stroke-neutral-overlay-primary: #52525266;
+  --hq-stroke-neutral-primary: var(--hq-neutral-800);
+  --hq-stroke-neutral-second: var(--hq-neutral-700);
+  --hq-stroke-neutral-inverse: var(--hq-neutral-0);
+  --hq-stroke-neutral-tertiary: var(--hq-neutral-600);
+  --hq-icon-neutral-primary: var(--hq-neutral-0);
+  --hq-icon-neutral-secondary: var(--hq-neutral-300);
+  --hq-icon-neutral-tertiary: var(--hq-neutral-600);
+  --hq-icon-neutral-inverse: var(--hq-neutral-900);
+}
+
+/* text-style, effect */
+.hq-heading-h1-bold { font: 600 64px/72px "Rethink Sans"; letter-spacing: 0px; }
+.hq-heading-h2-bold { font: 600 56px/64px "Rethink Sans"; letter-spacing: 0px; }
+.hq-heading-h3-bold { font: 600 48px/56px "Rethink Sans"; letter-spacing: 0px; }
+.hq-heading-h4-bold { font: 600 32px/40px "Rethink Sans"; letter-spacing: 0px; }
+.hq-heading-h5-bold { font: 600 24px/32px "Rethink Sans"; letter-spacing: 0px; }
+.hq-body-24-regular { font: 400 24px/32px "Rethink Sans"; letter-spacing: 0px; }
+.hq-body-24-medium { font: 500 24px/32px "Rethink Sans"; letter-spacing: 0px; }
+.hq-body-24-bold { font: 600 24px/32px "Rethink Sans"; letter-spacing: 0px; }
+.hq-body-16-regular { font: 400 16px/24px "Rethink Sans"; letter-spacing: 0px; }
+.hq-body-16-medium { font: 500 16px/24px "Rethink Sans"; letter-spacing: 0px; }
+.hq-body-16-bold { font: 600 16px/24px "Rethink Sans"; letter-spacing: 0px; }
+.hq-body-14-regular { font: 400 14px/20px "Rethink Sans"; letter-spacing: 0px; }
+.hq-body-14-medium { font: 500 14px/20px "Rethink Sans"; letter-spacing: 0px; }
+.hq-body-14-bold { font: 600 14px/20px "Rethink Sans"; letter-spacing: 0px; }
+.hq-body-12-regular { font: 400 12px/18px "Rethink Sans"; letter-spacing: 0px; }
+.hq-body-12-medium { font: 500 12px/18px "Rethink Sans"; letter-spacing: 0px; }
+.hq-body-12-bold { font: 600 12px/18px "Rethink Sans"; letter-spacing: 0px; }
+.hq-body-10-regular { font: 400 10px/14px "Rethink Sans"; letter-spacing: 0px; }
+.hq-body-10-medium { font: 500 10px/14px "Rethink Sans"; letter-spacing: 0px; }
+.hq-body-10-bold { font: 600 10px/14px "Rethink Sans"; letter-spacing: 0px; }
+.hq-body-18-regular { font: 400 18px/24px "Rethink Sans"; letter-spacing: 0px; }
+.hq-body-18-medium { font: 500 18px/24px "Rethink Sans"; letter-spacing: 0px; }
+.hq-body-18-bold { font: 700 18px/24px "Rethink Sans"; letter-spacing: 0px; }
+.hq-time-64-regular { font: 400 64px/72px "Rethink Sans"; letter-spacing: 0px; }
+.hq-time-24-semibold { font: 600 24px/28px "Rethink Sans"; letter-spacing: 0px; }
+.hq-time-24-regular { font: 400 24px/28px "Rethink Sans"; letter-spacing: 0px; }
+.hq-effect-shadow-elevation-2 { box-shadow: 0px 4px 16px 0px #12141c1f, 0px 1px 4px 0px #12141c0f; }
+.hq-effect-inter-shadown-lg { box-shadow: inset 0px 0px 35px 0px #f9fff080; }
+.hq-effect-backgroundblur-scrim { backdrop-filter: blur(10px); }
+.hq-effect-inter-shadown-sm { box-shadow: inset 0px 0px 16.6px 0px #f9fff080; }
